@@ -1,0 +1,203 @@
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    margin: 0;
+    background: #f7f9fa;
+    color: #222;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+header {
+    background: #1a4d2e;
+    color: #fff;
+    padding: 0;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+}
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 1.2rem 2rem;
+}
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 2rem;
+    margin: 0;
+    padding: 0;
+}
+.nav-link {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.2s;
+}
+.nav-link.active, .nav-link:hover {
+    color: #f9c846;
+}
+main {
+    max-width: 900px;
+    margin: 2.5rem auto 0 auto;
+    padding: 0 1.5rem 2rem 1.5rem;
+    flex: 1;
+}
+.profile-container {
+    display: flex;
+    align-items: center;
+    gap: 2.5rem;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+    padding: 2.5rem 2rem;
+    flex-wrap: wrap;
+    max-width: 100%;
+    box-sizing: border-box;
+}
+.profile-photo {
+    width: 160px;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 4px solid #f9c846;
+    background: #eaeaea;
+    max-width: 100%;
+}
+.profile-info h1 {
+    margin: 0 0 0.3rem 0;
+    font-size: 2.2rem;
+    color: #1a4d2e;
+}
+.profile-info h2 {
+    margin: 0 0 1.2rem 0;
+    font-size: 1.2rem;
+    color: #3a6b35;
+    font-weight: 500;
+}
+.bio {
+    font-size: 1.05rem;
+    margin-bottom: 1.2rem;
+    color: #444;
+}
+.social-links {
+    display: flex;
+    gap: 1rem;
+}
+.social-btn {
+    background: #f9c846;
+    color: #1a4d2e;
+    padding: 0.5rem 1.2rem;
+    border-radius: 20px;
+    text-decoration: none;
+    font-weight: 500;
+    transition: background 0.2s;
+}
+.social-btn:hover {
+    background: #ffe9a7;
+}
+.page-section {
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+    padding: 2.5rem 2rem;
+    margin-bottom: 2rem;
+}
+.page-section h2 {
+    color: #1a4d2e;
+    margin-top: 0;
+}
+.experience-list {
+    list-style: disc inside;
+    margin: 1.2rem 0 0 0;
+    padding: 0 0 0 1.2rem;
+    color: #333;
+}
+.vision-section {
+    background: #f9c846;
+    color: #1a4d2e;
+    border-radius: 12px;
+    padding: 2rem 2rem 1.5rem 2rem;
+    margin-bottom: 2rem;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.04);
+}
+.vision-section h2 {
+    margin-top: 0;
+}
+.contact-list {
+    list-style: none;
+    padding: 0;
+    margin: 1.2rem 0 1.2rem 0;
+}
+
+.contact-social {
+    margin-bottom: 1.2rem;
+    font-size: 1.05rem;
+    color: #444;
+}
+
+.contact-btn {
+    background: #f9c846;
+    color: #1a4d2e;
+    border: none;
+    padding: 0.9rem 2.4rem;
+    border-radius: 24px;
+    font-size: 1.15rem;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 2px 8px rgba(26,77,46,0.10);
+    letter-spacing: 1px;
+    transition: background 0.2s, color 0.2s, transform 0.2s;
+    margin-top: 1rem;
+    display: inline-block;
+}
+
+.contact-btn:hover {
+    background: #1a4d2e;
+    color: #fff;
+    transform: translateY(-2px) scale(1.04);
+}
+
+.contact-btn-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    margin-top: 1.2rem;
+}
+footer {
+    background: #1a4d2e;
+    color: #fff;
+    text-align: center;
+    padding: 1.2rem 0;
+    font-size: 1rem;
+    margin-top: 2rem;
+    width: 100%;
+    position: relative;
+    bottom: 0;
+}
+
+@media (max-width: 700px) {
+    .profile-container {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 1.5rem;
+        width: 100%;
+        box-sizing: border-box;
+    }
+    main {
+        padding: 0 0.5rem 2rem 0.5rem;
+        width: 100%;
+        box-sizing: border-box;
+    }
+    .page-section, .vision-section {
+        padding: 1.2rem 0.8rem;
+        width: 100%;
+        box-sizing: border-box;
+    }
+}

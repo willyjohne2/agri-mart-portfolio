@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pope | Operations Manager at Agri-Mart</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">Agri-Mart</div>
+            <ul class="nav-links">
+                <li><a href="#home" class="nav-link active" onclick="showPage('home')">Home</a></li>
+                <li><a href="#about" class="nav-link" onclick="showPage('about')">About</a></li>
+                <li><a href="#contact" class="nav-link" onclick="showPage('contact')">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <!-- Home Page -->
+        <section id="home" class="page-section">
+            <div class="profile-container">
+                <img src="img/photo_1_2026-02-21_10-56-44.jpg" alt="Wilson M Njuguna - Operations Manager" class="profile-photo">
+                <div class="profile-info">
+                    <h1>Wilson M Njuguna</h1>
+                    <h2>Operations Manager at Agri-Mart</h2>
+                    <p class="bio">
+                        As Operations Manager at Agri-Mart, Wilson M Njuguna oversees the seamless flow of agricultural products from sourcing to delivery. With a keen focus on machinery procurement, logistics, and supply chain optimization, Wilson ensures that Agri-Mart remains a leader in efficient, reliable agricultural solutions for farmers and agribusinesses.
+                    </p>
+                    <div class="social-links">
+                        <a href="#" class="social-btn">WhatsApp</a>
+                        <a href="#" class="social-btn">Twitter</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- About Page -->
+        <section id="about" class="page-section" style="display:none;">
+            <h2>About Me</h2>
+            <p>
+                With over a decade of experience in agricultural management, Wilson M Njuguna has developed expertise in operations, machinery sourcing, and logistics. At Agri-Mart, Wilson leads a dedicated team to streamline processes, reduce costs, and deliver value to clients across the agricultural sector.
+            </p>
+            <h3>Experience</h3>
+            <ul class="experience-list">
+                <li>
+                    <strong>Operations Manager</strong> – Agri-Mart (2020–Present)<br>
+                    Leading operational strategy, machinery sourcing, and logistics for a national agricultural supplier.
+                </li>
+                <li>
+                    <strong>Logistics Coordinator</strong> – GreenFields Agro (2015–2020)<br>
+                    Managed supply chain operations and vendor relationships for a regional agribusiness.
+                </li>
+                <li>
+                    <strong>Procurement Specialist</strong> – FarmTech Solutions (2012–2015)<br>
+                    Oversaw machinery procurement and inventory management for agricultural clients.
+                </li>
+            </ul>
+        </section>
+        <!-- Contact Page -->
+        <section id="contact" class="page-section" style="display:none;">
+            <h2>Contact</h2>
+            <p>For business inquiries or to connect with Wilson M Njuguna, please use the contact details below:</p>
+            <ul class="contact-list">
+                <li>Email: <a href="mailto:wilson@agrimart.com">wilson@agrimart.com</a></li>
+                <li>Phone: <a href="tel:0113798611">0113798611</a></li>
+            </ul>
+            <div class="contact-social">
+                <span>Connect on social media:</span>
+                <div class="social-links">
+                    <a href="#" class="social-btn">WhatsApp</a>
+                    <a href="#" class="social-btn">Twitter</a>
+                    <a href="#" class="social-btn">Facebook</a>
+                </div>
+            </div>
+            <div class="contact-btn-wrapper">
+                <button class="contact-btn" onclick="window.location.href='mailto:wilson@agrimart.com'">Contact Me</button>
+            </div>
+        </section>
+        <!-- Vision Section (always visible at bottom) -->
+        <section id="vision" class="vision-section">
+            <h2>Vision</h2>
+            <p>
+                "To empower farmers and agribusinesses with innovative, reliable, and sustainable solutions, ensuring food security and prosperity for communities across the region."
+            </p>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2026 Agri-Mart. All rights reserved.</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
